@@ -16,11 +16,13 @@ The Main Menu is the player's initial interface into the game.
 * Quit
 
 ## New Game
+New game and character creation
 * Name
 * Class
 * Gender
 
 ## Game Loop
+The main game loop that includes world map
 * Character
 * Inventory
 * Move
@@ -29,16 +31,20 @@ The Main Menu is the player's initial interface into the game.
 * Game Menu
 
 ## Game Menu
+In-game menu is similar to the main menu, but tailored for in game functions.
 * Main Menu
 * Save Game
 * Load Game
+* Options
 * Help
 * Quit
 
 ## Combat
+Combat encounters
 TBD
 
 ## Merchant
+NPCs who offer goods & services in exchange for gold
 * Buy
 * Sell
 * Repair
