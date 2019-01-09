@@ -7,10 +7,8 @@
     * Merchant
 * Game Menu
 
-# Sub-states
-Within the main loops, the player has access to a number of commands or sub-states
-
 ## Main Menu
+The Main Menu is the player's initial interface into the game.
 * New Game
 * Load Game
 * Help
