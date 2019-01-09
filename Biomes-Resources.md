@@ -1,19 +1,22 @@
 # Biomes
-* 'Cave'
 * 'Forest'
 * 'Dark Forest'
 * 'Woodlands'
+* 'Alpine Grasslands'
 * 'Mountains'
-* 'Lake'
 * 'River'
+* 'Lake'
+* 'Grasslands'
+* 'Wetlands'
+* 'Salt Marsh'
+
+# Event biomes
+These biomes represent specific locations and entering them prompt a state change.
+* 'Cave'
 * 'Town'
 * 'Village'
 * 'Field'
 * 'Farm'
-* 'Grasslands'
-* 'Wetlands'
-* 'Salt Marsh'
-* 'Alpine Grasslands'
 
 Which resources are collected in which biomes?
 Are certain biomes impassible?
