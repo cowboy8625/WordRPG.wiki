@@ -12,5 +12,5 @@
     * Character Stats
 * Game Loop
     * Combat
-    * Crafting
-    * Shop
+    * Crafting(TBD)
+    * Shop(TBD)
