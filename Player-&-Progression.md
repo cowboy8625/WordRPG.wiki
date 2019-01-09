@@ -38,3 +38,18 @@ Describe how levels and experience work.
 * How are the base values for these stats determined.
 * How are these stats modified.
 * How do these stats affect other game systems
+
+# Progression
+There are a number of ways that the player and their character progress through the game.
+
+## Level/Exp
+The player gains experience and levels.
+
+## Gold
+The player gains gold which can be used to buy items and equipment
+
+## Equipment
+The player gains new equipment by buying it, salvage, or crafting.
+
+## Story
+The player progresses through the story and various side quests.
