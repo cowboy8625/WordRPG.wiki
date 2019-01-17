@@ -5,22 +5,22 @@ Combat in WordRPG is turn-based and takes place in an isolated encounter between
 Average combat encounter should take 5-8 rounds
 
 # Enemy Ranks
-Enemies can be divided into three broad ranks and present an challenge to the player at equivalent strength & level:
+Enemies can be divided into three broad categories of difficulty:
 * Grunt/Minion
 * Lieutenant
 * Boss
 
-Balance of enemy ranks is based on:
+Balance of types of enemeis needed to present a fair challenge to the player is:
 Player = 3 Grunts = 2 LTs = 1 Boss @~50% success
 
-By relying on exploiting weaknesses, temporary buffs, and strategy the player should be able to achieve 95% success rate against equivalent strength of enemies.
+By relying on exploiting weaknesses, temporary buffs, and strategy the player should be able to achieve ~95% success rate against equivalent strength of enemies.
 
-Enemy balance can be based on:
+Enemy balance can be adjusted through:
 * Hit Points
 * Damage resistance/immunity
 * Attack strength
 * Utility spells/abilities (particularly status effects)
-* Modes that require special tactics to counter
+* Modes that require special tactics to counter (Enraged, Guarded, etc.)
 
 # Base To-Hit Formula
 [to_hit_chance * modifiers * Random]
