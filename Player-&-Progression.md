@@ -1,6 +1,7 @@
 # Basic Information
-During New Game | Character creation, the player enters a name for their character and then selects a gender(male|female).  Maximum character name length is TBD
-Gender changes pronouns in story text.
+During New Game | Character creation, the player enters a name for their character and then selects a gender(male|female).  Maximum character name length is TBD but will be determined by field width in various screens
+Gender affects which pronouns are used in story text or dialogue.
+Does gender have other effects on gameplay?
 
 # Class
 ## Mage
@@ -43,13 +44,20 @@ Describe how levels and experience work.
 There are a number of ways that the player and their character progress through the game.
 
 ## Level/Exp
-The player gains experience and levels.
+The player gains experience and levels
+Describe how experience is gained and how much is needed for level progression.
+Describe how levels are gained and what benefits they give to the player.
 
 ## Gold
-The player gains gold which can be used to buy items and equipment
+The player gains gold which can be used to buy items and equipment.
+Create formula for determining how gold is awarded.
+Create formula for costs of goods & services.
 
 ## Equipment
 The player gains new equipment by buying it, salvage, or crafting.
 
 ## Story
 The player progresses through the story and various side quests.
+Create outline of main story arc.
+Create outlines for side quests or short arcs.
+Create overview for repeatable/procedural story content.
