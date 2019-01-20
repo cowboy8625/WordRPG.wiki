@@ -1,3 +1,4 @@
+![](https://github.com/cowboy8625/WordRPG/blob/CBruce/docs/images/game_states.PNG)
 # Game States
 * Main Menu
 * New Game
