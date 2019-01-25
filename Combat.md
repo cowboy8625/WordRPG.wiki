@@ -1,4 +1,3 @@
-# Combat
 Combat in WordRPG is turn-based and takes place in an isolated encounter between the player and one-three enemies of various races, classes, and levels.
 
 # Overview
@@ -41,7 +40,7 @@ Implement damage modifiers that results in same general outcome.
 * buffs - based on special abilities or consumables
 
 ## Further iteration
-After 4th iteration on player vs enemy combat, we should have a solid baseline for default combat mechanics.  Beyond that, we'll want to develop mechanics that further expand upon these combat mechanics.
+After 4th iteration on player vs enemy combat, we should have a solid baseline for default combat mechanics.  Beyond that, we can continue to add new mechanics that further expand upon base combat mechanics.
 * Level modifiers - Making combat easier or more difficult based on differences in player vs enemy level
 * Ranks - Making combat more difficult based on enemy rank
 * Damage types - implementing various types of damage that certain enemies might have strengths or weaknesses against
@@ -50,7 +49,7 @@ After 4th iteration on player vs enemy combat, we should have a solid baseline f
 
 # Mechanics
 ## Enemy Ranks
-Enemies can be divided into three broad categories of difficulty:
+TBD: Enemies can be divided into three broad categories of difficulty:
 * Grunt/Minion
 * Lieutenant
 * Boss
@@ -68,14 +67,14 @@ Enemy balance can be adjusted through:
 * Modes that require special tactics to counter (Enraged, Guarded, etc.)
 
 ## Base To-Hit Formula
-[to_hit_chance * modifiers * Random]
+TBD: [to_hit_chance * modifiers * Random]
 Note:There is always a 5% chance that an attack will miss and a 5% chance that the attack will be a 'critical'.
 
 ## Damage Formula
-[base_damage * modifiers]
+TBD: [base_damage * modifiers]
 
 ## Modifiers
-We'll want to enumerate what these things are and how they modify the base formula in positive or negative ways
+TBD: We'll want to enumerate what these things are and how they modify the base formula in positive or negative ways
 ### Modifiers to to-hit chance:
 * Player Stats
 * Player Class
