@@ -26,7 +26,7 @@ Implement most basic form of turn-based combat.
 
 ## Second iteration:
 Implement variable damage that results in same general outcome.
-Damage range - 75% - 125%
+* Damage range - 75% - 125%
 
 ## Third iteration:
 Implement variable hit-chance that results in same general outcome.
