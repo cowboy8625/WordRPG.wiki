@@ -4,9 +4,9 @@ Combat in WordRPG is turn-based and takes place in an isolated encounter between
 # Overview
 * Average combat encounter should take 5-7 rounds.
 * Player should have a 66% success rate on average.
-* Player should be able to make meaningful choices for equipment, skills, and use consumables that result in better success
+* Player should be able to make meaningful choices for equipment, skills, and use consumables for better results
 * Player combat abilities should become deeper and broader as they level up and gain new equipment, abilities, and consumables
-* Enemy combat abilities should increase over the length of the game so that the player is continued to be challenged as they progress through the game.
+* Enemy combat abilities should also increase over the length of the game so that the player is continued to be challenged as they progress through the game.
 
 # Development Plan
 ## First iteration:
