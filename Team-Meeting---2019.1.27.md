@@ -18,8 +18,8 @@
     * collaborating on Combat mechanics
 
 ### Combat
-    * Byteme8bit is going to refactor base classes for Character, Player, and Mob to clear up inherited properties/methods
-    * Everyone approves of Development plan [outlined here in wiki page](https://github.com/cowboy8625/WordRPG/wiki/Combat)
+* Byteme8bit is going to refactor base classes for Character, Player, and Mob to clear up inherited properties/methods
+* Everyone approves of Development plan [outlined here in wiki page](https://github.com/cowboy8625/WordRPG/wiki/Combat)
 
 ### Story
 * High-fantasy world, might have main player character from real-world playing in virtual environment
@@ -31,6 +31,7 @@
 * Want to have future brainstorming discussions to hash out more details.
 
 ### GitHub
+* Discussed some of the features on GitHub project site: issue/bug tracking, milestones, wiki pages
 * Potential project website through GitHub(pages.github.com)
 
 ### Other
