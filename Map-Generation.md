@@ -22,6 +22,8 @@ There are no hard limits about the number of Tiles that can/must be defined or w
 For more fun, we can use multiple Tilesets with a shared source image. So we could do things like define a winter or nightime Tileset for the world map and change the way it appears on screen.
 
 ## Map Source Image
+![Current test map for the world](https://github.com/cowboy8625/WordRPG/blob/CBruce/WordRPG/map/images/test_island2.png)
+
 Once a Tileset has been defined, you can create a new image that will be the source for all of the Tiles in a Map.
 * The dimensions of this image can be any value and determine the final dimensions of the Table array that holds the columns and rows of Tile data in each cell.
 * Because of the 8x16 pixel characters in the terminal window, map images should be twice as wide as they are tall in order to appear square on a screen
