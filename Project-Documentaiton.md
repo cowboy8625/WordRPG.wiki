@@ -8,7 +8,7 @@
 
 ## System Details
 * [Game states](https://github.com/cowboy8625/WordRPG/wiki/Game-States)
-* [Map Generation](https://github.com/cowboy8625/WordRPG/wiki/Map-Generation)
+* [Map Creation](https://github.com/cowboy8625/WordRPG/wiki/Map-Creation)
 
 ## Meeting Notes:
 * [2019.1.27](https://github.com/cowboy8625/WordRPG/wiki/Team-Meeting---2019.1.27)
